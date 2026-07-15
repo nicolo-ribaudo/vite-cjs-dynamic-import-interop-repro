@@ -1,0 +1,17 @@
+{
+  "name": "vite-cjs-dynamic-import-interop-repro",
+  "private": true,
+  "_comment_type": "NOTE: intentionally NO \"type\": \"module\" here. That makes the importing .js module format-neutral (Unknown), which is what triggers the dev-vs-build interop mismatch below.",
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "faux-esm-cjs": "file:./faux-esm-cjs"
+  },
+  "devDependencies": {
+    "vite": "^8.0.0"
+  }
+}

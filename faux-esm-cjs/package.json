@@ -1,0 +1,6 @@
+{
+  "name": "faux-esm-cjs",
+  "version": "1.0.0",
+  "//": "A CommonJS package that marks itself as a transpiled ES module (__esModule) and puts the real value on `.default`. This is exactly the shape most Babel/tsc CJS output has.",
+  "main": "index.js"
+}
